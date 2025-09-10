@@ -1,0 +1,13 @@
+{
+  "uuid": "f5fd95cb-2eee-4d59-a675-f44928a058ba",
+  "plugin_name": "Idle Frames",
+  "plugin_author": "xJqms",
+  "plugin_description": "Limits your FPS and game volume when the game window isn't focused or is idle.",
+  "plugin_version": "1.0.0",
+  "game_version": "1.21.100",
+  "supported_game_version_ranges": [
+    "0.0.0-9.99.9"
+  ],
+  "runtime_version": 5,
+  "target_assembly": "IdleFrames.dll"
+}
